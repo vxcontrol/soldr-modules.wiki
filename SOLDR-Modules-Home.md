@@ -1,4 +1,4 @@
-# SOLDR modules home page
+# SOLDR modules repository
 
 ## Modules design and architecture
 
