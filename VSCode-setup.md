@@ -23,7 +23,7 @@ First of all you need to download modules source code:
     git submodule init
     git submodule update
     cd luapower/
-    ./mgit clone git@github.com:vxcontrol/vxlua/luapower-repos.git
+    ./mgit clone git@github.com:vxcontrol/soldr-luapower-repos.git
     ./mgit clone-all
     
 
@@ -85,7 +85,7 @@ In VSCode you need to add following launch configuration:
           },
 		  "request": "launch",
 		  "cwd": "${workspaceFolder}",
-		  "luaexe": "${workspaceFolder}/luapower/bin/${env:LUAPOWER_PLATFORM}/luajit",
+		  "luaexe": "${workspaceFolder}/luapower/bin/${env:LUAPOWER_PLATFORM}/luajit-bin",
 		  "path": "${workspaceFolder}/tests_framework/lua/?.lua;${workspaceFolder}/tests_framework/lua/?/init.lua;${workspaceFolder}/luapower/?.lua;${workspaceFolder}/luapower/?/init.lua;${workspaceFolder}/utils/?.lua;${workspaceFolder}/utils/?/init.lua",
 		  "cpath": "${workspaceFolder}/luapower/bin/${env:LUAPOWER_PLATFORM}/lib?.dylib;${workspaceFolder}/luapower/bin/${env:LUAPOWER_PLATFORM}/clib/?.so;${workspaceFolder}/luapower/bin/${env:LUAPOWER_PLATFORM}/lib?.dll;${workspaceFolder}/luapower/bin/${env:LUAPOWER_PLATFORM}/clib/?.dll",
 		  "stopOnEntry": false,
