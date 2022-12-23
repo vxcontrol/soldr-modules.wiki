@@ -10,7 +10,9 @@ In addition to base testing framework there is a package "utils/mock" which give
 
 It is recommended to use the following approach to store unit tests:
 
-Naming: {module_name}_{module_side}_spec.lua, where module_name is a full name of the module and module_side is either client or server. Tests placement: folder "/tests" in the Soldr-modules repository.
+Naming: `{module_name}_{module_side}_spec.lua`, where `module_name` is a full name of the module and `module_side` is either client or server. 
+
+Tests placement: folder `/tests` in the Soldr-modules repository.
 
 Common test structure (full-featured example can be found [here](https://github.com/vxcontrol/soldr-modules/blob/master/tests/file_remover_client_spec.lua)):
 ```lua
