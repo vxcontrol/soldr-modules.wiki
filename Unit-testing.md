@@ -75,6 +75,8 @@ Legend:
 
 ## Tests starting
 
+Unit tests can be started directly from the terminal:
+
 ```sh
     cd soldr-modules
 
@@ -86,3 +88,4 @@ Legend:
     ./tests_framework/lua/bin/busted.$LUAPOWER_PLATFORM.cmd tests/.
 ```
 
+Also, it is possible to start tests using Busted plugin in VSCode, check [this page](https://github.com/vxcontrol/soldr-modules/wiki/VSCode-setup) for more information on how to configure VSCode for modules development.
